@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Metro & bundle artifacts
+*.jsbundle
+*.hbc
+.metro-health-check*
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/.cxx/
+android/local.properties
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# iOS
+ios/Pods/
+ios/build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+
+# Environment & logs
+.env
+.env.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
